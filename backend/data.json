@@ -1,0 +1,80 @@
+{
+  "members": [
+    "Harsh",
+    "Aditya",
+    "Krishna",
+    "Prateek"
+  ],
+  "expenses": [
+    {
+      "id": 1771518674814,
+      "paidBy": "Harsh",
+      "amount": 500,
+      "description": "Dinner",
+      "splitType": "equal",
+      "splits": {
+        "Harsh": 0,
+        "Aditya": 125,
+        "Krishna": 125,
+        "Prateek": 125
+      },
+      "date": "2026-02-19T16:31:14.814Z"
+    },
+    {
+      "id": 1771518698618,
+      "paidBy": "Aditya",
+      "amount": 500,
+      "description": "Movie",
+      "splitType": "equal",
+      "splits": {
+        "Harsh": 125,
+        "Aditya": 0,
+        "Krishna": 125,
+        "Prateek": 125
+      },
+      "date": "2026-02-19T16:31:38.618Z"
+    },
+    {
+      "id": 1771519275561,
+      "paidBy": "Prateek",
+      "amount": 500,
+      "description": "Sports",
+      "splitType": "custom",
+      "splits": {
+        "Harsh": 125,
+        "Aditya": 125,
+        "Krishna": 0,
+        "Prateek": 250
+      },
+      "date": "2026-02-19T16:41:15.561Z"
+    },
+    {
+      "id": 1771519395334,
+      "paidBy": "Prateek",
+      "amount": 500,
+      "description": "Dinner",
+      "splitType": "equal",
+      "splits": {
+        "Harsh": 125,
+        "Aditya": 125,
+        "Krishna": 125,
+        "Prateek": 125
+      },
+      "date": "2026-02-19T16:43:15.334Z"
+    },
+    {
+      "id": 1771519470564,
+      "paidBy": "Prateek",
+      "amount": 5000,
+      "description": "Party",
+      "splitType": "custom",
+      "splits": {
+        "Harsh": 755,
+        "Aditya": 120,
+        "Krishna": 125,
+        "Prateek": 4000
+      },
+      "date": "2026-02-19T16:44:30.564Z"
+    }
+  ]
+}
